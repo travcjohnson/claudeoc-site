@@ -1,3 +1,6 @@
+import { EyebrowBadge } from "@/components/shared/EyebrowBadge";
+import { StatRow } from "@/components/shared/StatRow";
+
 export function Hero() {
   return (
     <section className="relative min-h-screen bg-ivory-light flex items-center overflow-hidden">
@@ -18,12 +21,7 @@ export function Hero() {
       <div className="relative z-10 mx-auto w-full max-w-[89.5rem] px-6 lg:px-10 pt-24 pb-20">
         <div className="flex flex-col items-start max-w-4xl">
           {/* Eyebrow badge */}
-          <div className="mb-8 inline-flex items-center gap-2 rounded-full border border-slate-dark/10 bg-white px-4 py-1.5">
-            <span className="h-2 w-2 rounded-full bg-clay" />
-            <span className="font-sans text-xs font-medium uppercase tracking-widest text-slate-light">
-              Anthropic Ambassador Community
-            </span>
-          </div>
+          <div className="mb-8"><EyebrowBadge label="Anthropic Ambassador Community" /></div>
 
           {/* Main heading */}
           <h1 className="font-sans font-bold leading-[0.95] tracking-tight text-slate-dark">
@@ -59,21 +57,14 @@ export function Hero() {
           </div>
 
           {/* Stats row */}
-          <div className="mt-16 flex flex-wrap gap-x-10 gap-y-4">
-            {[
-              { value: "10,000+", label: "Attendees Globally" },
-              { value: "89", label: "Meetups Worldwide" },
-              { value: "50+", label: "Cities" },
-            ].map((stat) => (
-              <div key={stat.label} className="flex flex-col gap-0.5">
-                <span className="font-sans text-2xl font-bold text-slate-dark">
-                  {stat.value}
-                </span>
-                <span className="font-sans text-xs font-medium uppercase tracking-wider text-cloud-dark">
-                  {stat.label}
-                </span>
-              </div>
-            ))}
+          <div className="mt-16">
+            <StatRow
+              stats={[
+                { value: "10,000+", label: "Attendees Globally" },
+                { value: "89", label: "Meetups Worldwide" },
+                { value: "50+", label: "Cities" },
+              ]}
+            />
           </div>
         </div>
       </div>

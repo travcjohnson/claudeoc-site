@@ -1,3 +1,5 @@
+import { SectionHeader } from "@/components/shared/SectionHeader";
+
 const expectCards = [
   {
     icon: "🛠️",
@@ -30,15 +32,10 @@ export function About() {
     <section id="about" className="bg-ivory-medium py-24 lg:py-32">
       <div className="mx-auto max-w-[89.5rem] px-6 lg:px-10">
         {/* Section header */}
-        <div className="mb-16 max-w-2xl">
-          <h2 className="font-sans text-4xl font-bold tracking-tight text-slate-dark md:text-5xl">
-            What is ClaudeOC?
-          </h2>
-          <p className="mt-5 font-serif text-xl leading-relaxed text-slate-light">
-            A community rooted in curiosity, built for people who want to
-            understand — and shape — how AI changes the way we work and live.
-          </p>
-        </div>
+        <SectionHeader
+          title="What is ClaudeOC?"
+          subtitle="A community rooted in curiosity, built for people who want to understand — and shape — how AI changes the way we work and live."
+        />
 
         {/* Two-column grid */}
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-20">
