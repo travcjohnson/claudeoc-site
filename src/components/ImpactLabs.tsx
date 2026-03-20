@@ -64,7 +64,7 @@ export function ImpactLabs() {
           {/* Left — Description */}
           <div className="flex flex-col gap-6">
             <p className="font-serif text-base leading-relaxed text-cloud-light">
-              Impact Labs are Anthropic&apos;s official community hackathon program —
+              Impact Labs are Anthropic's official community hackathon program —
               where local ambassadors partner with institutions to tackle
               real-world challenges using AI. Each lab is focused, funded, and
               open to the community.
@@ -88,11 +88,11 @@ export function ImpactLabs() {
             </h3>
             <p className="mb-6 font-serif text-sm leading-relaxed text-cloud-light">
               Are you a nonprofit, university, or institution with a challenge
-              that AI could help solve? We&apos;re looking for partners.
+              that AI could help solve? We're looking for partners.
             </p>
 
             <p className="mb-4 font-sans text-xs font-semibold uppercase tracking-widest text-cloud-medium">
-              Who&apos;s a good fit
+              Who's a good fit
             </p>
             <ul className="mb-8 flex flex-col gap-3">
               {partnerFits.map((fit) => (
