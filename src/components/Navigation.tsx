@@ -3,11 +3,10 @@
 import { useState, useEffect } from "react";
 
 const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Events", href: "#events" },
-  { label: "Impact Labs", href: "#impact-labs" },
-  { label: "Get Involved", href: "#get-involved" },
-  { label: "Connect", href: "#connect" },
+  { label: "Events", href: "/#events" },
+  { label: "About", href: "/#about" },
+  { label: "Training", href: "/training" },
+  { label: "Sponsors", href: "/sponsors" },
 ];
 
 export function Navigation() {
@@ -41,7 +40,7 @@ export function Navigation() {
     >
       <nav className="mx-auto flex max-w-[89.5rem] items-center justify-between px-6 py-4 lg:px-10">
         {/* Logo */}
-        <a href="#" className="flex items-center gap-2.5 no-underline">
+        <a href="/" className="flex items-center gap-2.5 no-underline">
           <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-clay">
             <svg
               width="20"
@@ -78,7 +77,7 @@ export function Navigation() {
 
         {/* Desktop CTA */}
         <a
-          href="#get-involved"
+          href="/#get-involved"
           className="hidden rounded-lg bg-slate-dark px-5 py-2.5 font-sans text-sm font-medium text-ivory-light transition-colors hover:bg-slate-medium md:inline-block"
         >
           Join the Community
@@ -128,7 +127,7 @@ export function Navigation() {
             </a>
           ))}
           <a
-            href="#get-involved"
+            href="/#get-involved"
             onClick={() => setMobileOpen(false)}
             className="mt-4 rounded-lg bg-slate-dark px-8 py-3 font-sans text-base font-medium text-ivory-light transition-colors hover:bg-slate-medium"
           >
